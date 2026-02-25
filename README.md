@@ -6,7 +6,7 @@ I am a software developer with **1.5+ years of commercial experience** (Agency &
 
 Currently in my final year of Computer Science and available for **part-time remote contract work (20h/week)**.
 
-📫 **Reach me at:** [petru.balan.54@gmail.com](mailto:petru.balan.54@gmail.com) | [LinkedIn](https://www.linkedin.com/in/balan-petru/) | Portfolio: [petrubalan.com](petrubalan.com)
+📫 **Reach me at:** [petru.balan.54@gmail.com](mailto:petru.balan.54@gmail.com) | [LinkedIn](https://www.linkedin.com/in/balan-petru/) | Portfolio: [petrubalan.com](https://www.petrubalan.com/)
 
 ---
 
